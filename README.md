@@ -7,3 +7,4 @@ Subject Name: Project Management with GIT
 Subject Code: BCS358C
 Academic Year: 2025-26
 Mobile No: 6305332213
+My Date of joining to GITW: 15th sep 2024
