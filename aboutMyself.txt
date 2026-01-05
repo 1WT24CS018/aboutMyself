@@ -1,0 +1,8 @@
+Title: MS
+Full Name: Sarakhan
+USN:1WT24CS018
+Semester: Third
+Section: A
+Branch: cse
+Year of Admission: 2024
+College Name: GITW
