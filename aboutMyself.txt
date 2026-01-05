@@ -6,3 +6,7 @@ Section: A
 Branch: cse
 Year of Admission: 2024
 College Name: GITW
+SSLC: ik
+PUC: rk
+UG: 2nd year be cse
+
